@@ -1,0 +1,6 @@
+{
+  "name": "Andrei Tarkovsky — Sinemanın Şairi",
+  "description": "Zamanı görüntüye, belleği perdeye mühürleyen yönetmen Andrei Tarkovsky'nin yaşamı, çalışmaları, zaman çizelgesi ve kaynakçası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
